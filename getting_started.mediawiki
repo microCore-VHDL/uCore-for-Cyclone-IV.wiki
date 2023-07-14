@@ -1,2 +1,3 @@
 = Getting started =
 * We need a "getting_started.pdf" textfile with a step-by-step explanation of how to set up your board and software to get uCore running on the EP4CE6E RZ-easy prototyping board.
+* For a start, I will paste the text from the LFXP2-8 repo. This can then be modified in-place until it reflects the specifics of the Cyclone IV design.
