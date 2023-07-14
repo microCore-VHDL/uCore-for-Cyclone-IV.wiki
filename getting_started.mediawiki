@@ -11,7 +11,7 @@ To experiment with the prototyping board, you need:
     6. The uCore/uForth codesign environment from git. If you have e.g. github CLI installed, do 'git clone https://github.com/microCore-VHDL/LFXP2_8_protoboard'. If not, you can download all files as a .ZIP-file. Go to https://github.com/microCore-VHDL/LFXP2_8_protoboard, klick on the 'Code' button and select 'Download ZIP'.
     7. A Lattice Diamond design environment including the ModelSim simulator, the Synplicity synthesizer, the Lattice place&route and JTAG programmer software from https://www.latticesemi.com/latticediamond. When download has finished, click the 'Licensing' button. You receive a free license, which must be renewed once a year.
 
-FPGA Configuration
+* FPGA Configuration
 
 At first, the FPGA has to be configured. Plug the JTAG programmer into the dual row 10 pin  connector. Check ./documents/LFXP2_schematic.pdf for its pinout.
 
@@ -19,7 +19,7 @@ At first, the FPGA has to be configured. Plug the JTAG programmer into the dual 
 
 JEDEC configuration files for 16, 18, 24, 27, and 32 bits data widths have been prepared in ./lattice. If not running a 32 bit system, you have to adapt some ./vhd/architecture_pkg.vhd constants according to the table "XP2-8E internal Memory Map" in the architecture file.. 
 
-Running coretest.fs
+* Running coretest.fs
 
 First you have to make sure that the UART on your host matches the one specified in gforth062.sh, which will be mapped to the name '/dev/ttyUSB0'. The command line in ./software/umbilical.fs should match your host's OS. Please note that gforth062.sh has been prepared for a Linux environment.
 
