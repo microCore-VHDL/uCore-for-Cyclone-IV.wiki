@@ -1,1 +1,2 @@
 = Getting started =
+* We need a "getting_started.pdf" textfile with a step-by-step explanation of how to set up your board and software to get uCore running on the EP4CE6E RZ-easy prototyping board.
